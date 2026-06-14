@@ -1,0 +1,20 @@
+body{
+    font-size:14px;
+}
+
+.card{
+    border:none;
+    border-radius:12px;
+}
+
+.stat-card{
+    transition:0.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-3px);
+}
+
+.sidebar-link{
+    text-decoration:none;
+}
